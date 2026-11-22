@@ -1537,6 +1537,70 @@
         "crystal",
         "stone"
       ]
+    },
+    {
+      "slug": "snowflake",
+      "page": "how-to-draw-a-snowflake.html",
+      "title": "How to Draw a Snowflake",
+      "subject": "Snowflake",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-11-22",
+      "tags": [
+        "snowflake",
+        "winter",
+        "snow"
+      ]
+    },
+    {
+      "slug": "hot-chocolate",
+      "page": "how-to-draw-hot-chocolate.html",
+      "title": "How to Draw Hot Chocolate",
+      "subject": "Hot Chocolate",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-11-22",
+      "tags": [
+        "hot chocolate",
+        "cocoa",
+        "drink",
+        "winter",
+        "marshmallow"
+      ]
+    },
+    {
+      "slug": "mitten",
+      "page": "how-to-draw-a-mitten.html",
+      "title": "How to Draw a Mitten",
+      "subject": "Mitten",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-11-22",
+      "tags": [
+        "mitten",
+        "winter",
+        "glove",
+        "clothes"
+      ]
+    },
+    {
+      "slug": "sled",
+      "page": "how-to-draw-a-sled.html",
+      "title": "How to Draw a Sled",
+      "subject": "Sled",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-22",
+      "tags": [
+        "sled",
+        "winter",
+        "snow",
+        "sledge"
+      ]
     }
   ]
 }

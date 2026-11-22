@@ -1683,6 +1683,78 @@
       "sheet": "assets/pebble-buddy/sheet.png",
       "thumb": "assets/pebble-buddy/final.png",
       "stepsData": "assets/pebble-buddy/steps.js"
+    },
+    {
+      "slug": "snowflake",
+      "title": "How to Draw a Snowflake",
+      "subject": "Snowflake",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "snowflake",
+        "winter",
+        "snow"
+      ],
+      "page": "tutorials/how-to-draw-a-snowflake.html",
+      "sheet": "assets/snowflake/sheet.png",
+      "thumb": "assets/snowflake/final.png",
+      "stepsData": "assets/snowflake/steps.js"
+    },
+    {
+      "slug": "hot-chocolate",
+      "title": "How to Draw Hot Chocolate",
+      "subject": "Hot Chocolate",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "hot chocolate",
+        "cocoa",
+        "drink",
+        "winter",
+        "marshmallow"
+      ],
+      "page": "tutorials/how-to-draw-hot-chocolate.html",
+      "sheet": "assets/hot-chocolate/sheet.png",
+      "thumb": "assets/hot-chocolate/final.png",
+      "stepsData": "assets/hot-chocolate/steps.js"
+    },
+    {
+      "slug": "mitten",
+      "title": "How to Draw a Mitten",
+      "subject": "Mitten",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "mitten",
+        "winter",
+        "glove",
+        "clothes"
+      ],
+      "page": "tutorials/how-to-draw-a-mitten.html",
+      "sheet": "assets/mitten/sheet.png",
+      "thumb": "assets/mitten/final.png",
+      "stepsData": "assets/mitten/steps.js"
+    },
+    {
+      "slug": "sled",
+      "title": "How to Draw a Sled",
+      "subject": "Sled",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "sled",
+        "winter",
+        "snow",
+        "sledge"
+      ],
+      "page": "tutorials/how-to-draw-a-sled.html",
+      "sheet": "assets/sled/sheet.png",
+      "thumb": "assets/sled/final.png",
+      "stepsData": "assets/sled/steps.js"
     }
   ]
 }
