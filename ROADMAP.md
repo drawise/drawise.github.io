@@ -11,7 +11,7 @@ Age bands:
 
 Status: ✅ live · 🔜 in the first batch · blank = planned.
 
-**Full roadmap complete — all 70 tutorials live as of Nov 17, 2026. Library extended to 80 on Nov 18, 2026 (Christmas batch + Dinosaurs category) and to 96 on Nov 19, 2026 (vehicles + wild animals + Cute Monsters).**
+**Full roadmap complete — all 70 tutorials live as of Nov 17, 2026. Library extended to 80 on Nov 18, 2026 (Christmas batch + Dinosaurs category) and to 96 on Nov 19, 2026 (vehicles + wild animals + Cute Monsters), then to **100** on Nov 22, 2026 (Winter 4: snowflake, hot chocolate, mitten, sled).**
 
 ## First batch (produce in this order)
 
@@ -76,6 +76,7 @@ Ice Cream, Cupcake, Turtle, Unicorn.
 - Strawberry (5) ✅
 - Watermelon slice (4, ages 3–5) ✅
 - Bubble tea (7) ✅
+- Hot chocolate (6) ✅ — added Nov 22, 2026
 - Avocado (5) ✅
 - Pizza slice (6) ✅
 
@@ -99,9 +100,10 @@ Ice Cream, Cupcake, Turtle, Unicorn.
 - Bee (6) ✅
 - Snowman (5) — for December ✅
 - Christmas tree (6) — for December ✅
+- Snowflake (5) ✅ — added Nov 22, 2026
 - Pumpkin (6) — for October ✅
 - Easter egg (4) — for spring ✅
-- Leaf & acorn (5) — for autumn
+- Leaf & acorn (5) ✅
 - Santa (8) ✅ — added Nov 18, 2026
 - Reindeer (8) ✅ — added Nov 18, 2026
 - Gingerbread man (6) ✅ — added Nov 18, 2026
@@ -118,6 +120,8 @@ Ice Cream, Cupcake, Turtle, Unicorn.
 - Train (8) ✅ — added Nov 19, 2026
 - Fire truck (9) ✅ — added Nov 19, 2026
 - Digger (9) ✅ — added Nov 19, 2026
+- Mitten (5) ✅ — added Nov 22, 2026
+- Sled (7) ✅ — added Nov 22, 2026
 - Crown (5) ✅
 - Heart with wings (6) ✅
 
