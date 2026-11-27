@@ -2052,6 +2052,24 @@
       "sheet": "assets/dino-footprint/sheet.png",
       "thumb": "assets/dino-footprint/final.png",
       "stepsData": "assets/dino-footprint/steps.js"
+    },
+    {
+      "slug": "velociraptor",
+      "title": "How to Draw a Velociraptor",
+      "subject": "Velociraptor",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "dinosaur",
+        "dino",
+        "velociraptor",
+        "raptor"
+      ],
+      "page": "tutorials/how-to-draw-a-velociraptor.html",
+      "sheet": "assets/velociraptor/sheet.png",
+      "thumb": "assets/velociraptor/final.png",
+      "stepsData": "assets/velociraptor/steps.js"
     }
   ]
 }

@@ -1864,6 +1864,22 @@
         "footprint",
         "track"
       ]
+    },
+    {
+      "slug": "velociraptor",
+      "page": "how-to-draw-a-velociraptor.html",
+      "title": "How to Draw a Velociraptor",
+      "subject": "Velociraptor",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "dinosaur",
+        "dino",
+        "velociraptor",
+        "raptor"
+      ]
     }
   ]
 }
