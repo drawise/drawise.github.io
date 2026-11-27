@@ -1755,6 +1755,145 @@
       "sheet": "assets/sled/sheet.png",
       "thumb": "assets/sled/final.png",
       "stepsData": "assets/sled/steps.js"
+    },
+    {
+      "slug": "teddy-bear",
+      "title": "How to Draw a Teddy Bear",
+      "subject": "Teddy Bear",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "teddy bear",
+        "bear",
+        "toy"
+      ],
+      "page": "tutorials/how-to-draw-a-teddy-bear.html",
+      "sheet": "assets/teddy-bear/sheet.png",
+      "thumb": "assets/teddy-bear/final.png",
+      "stepsData": "assets/teddy-bear/steps.js"
+    },
+    {
+      "slug": "hamburger",
+      "title": "How to Draw a Hamburger",
+      "subject": "Hamburger",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "hamburger",
+        "burger",
+        "food"
+      ],
+      "page": "tutorials/how-to-draw-a-hamburger.html",
+      "sheet": "assets/hamburger/sheet.png",
+      "thumb": "assets/hamburger/final.png",
+      "stepsData": "assets/hamburger/steps.js"
+    },
+    {
+      "slug": "birthday-cake",
+      "title": "How to Draw a Birthday Cake",
+      "subject": "Birthday Cake",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "birthday cake",
+        "cake",
+        "birthday",
+        "candles"
+      ],
+      "page": "tutorials/how-to-draw-a-birthday-cake.html",
+      "sheet": "assets/birthday-cake/sheet.png",
+      "thumb": "assets/birthday-cake/final.png",
+      "stepsData": "assets/birthday-cake/steps.js"
+    },
+    {
+      "slug": "snail",
+      "title": "How to Draw a Snail",
+      "subject": "Snail",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "snail",
+        "shell",
+        "garden"
+      ],
+      "page": "tutorials/how-to-draw-a-snail.html",
+      "sheet": "assets/snail/sheet.png",
+      "thumb": "assets/snail/final.png",
+      "stepsData": "assets/snail/steps.js"
+    },
+    {
+      "slug": "caterpillar",
+      "title": "How to Draw a Caterpillar",
+      "subject": "Caterpillar",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "caterpillar",
+        "bug",
+        "leaf"
+      ],
+      "page": "tutorials/how-to-draw-a-caterpillar.html",
+      "sheet": "assets/caterpillar/sheet.png",
+      "thumb": "assets/caterpillar/final.png",
+      "stepsData": "assets/caterpillar/steps.js"
+    },
+    {
+      "slug": "starfish",
+      "title": "How to Draw a Starfish",
+      "subject": "Starfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "starfish",
+        "sea star",
+        "ocean"
+      ],
+      "page": "tutorials/how-to-draw-a-starfish.html",
+      "sheet": "assets/starfish/sheet.png",
+      "thumb": "assets/starfish/final.png",
+      "stepsData": "assets/starfish/steps.js"
+    },
+    {
+      "slug": "astronaut",
+      "title": "How to Draw an Astronaut",
+      "subject": "Astronaut",
+      "category": "fantasy",
+      "difficulty": "Easy",
+      "steps": 9,
+      "tags": [
+        "astronaut",
+        "space",
+        "moon"
+      ],
+      "page": "tutorials/how-to-draw-an-astronaut.html",
+      "sheet": "assets/astronaut/sheet.png",
+      "thumb": "assets/astronaut/final.png",
+      "stepsData": "assets/astronaut/steps.js"
+    },
+    {
+      "slug": "baby-dino-egg",
+      "title": "How to Draw a Baby Dinosaur in an Egg",
+      "subject": "Baby Dinosaur in an Egg",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "dinosaur",
+        "dino",
+        "egg",
+        "baby",
+        "hatching"
+      ],
+      "page": "tutorials/how-to-draw-a-baby-dinosaur-in-an-egg.html",
+      "sheet": "assets/baby-dino-egg/sheet.png",
+      "thumb": "assets/baby-dino-egg/final.png",
+      "stepsData": "assets/baby-dino-egg/steps.js"
     }
   ]
 }

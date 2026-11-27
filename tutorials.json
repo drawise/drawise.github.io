@@ -1601,6 +1601,129 @@
         "snow",
         "sledge"
       ]
+    },
+    {
+      "slug": "teddy-bear",
+      "page": "how-to-draw-a-teddy-bear.html",
+      "title": "How to Draw a Teddy Bear",
+      "subject": "Teddy Bear",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "teddy bear",
+        "bear",
+        "toy"
+      ]
+    },
+    {
+      "slug": "hamburger",
+      "page": "how-to-draw-a-hamburger.html",
+      "title": "How to Draw a Hamburger",
+      "subject": "Hamburger",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "hamburger",
+        "burger",
+        "food"
+      ]
+    },
+    {
+      "slug": "birthday-cake",
+      "page": "how-to-draw-a-birthday-cake.html",
+      "title": "How to Draw a Birthday Cake",
+      "subject": "Birthday Cake",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "birthday cake",
+        "cake",
+        "birthday",
+        "candles"
+      ]
+    },
+    {
+      "slug": "snail",
+      "page": "how-to-draw-a-snail.html",
+      "title": "How to Draw a Snail",
+      "subject": "Snail",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "snail",
+        "shell",
+        "garden"
+      ]
+    },
+    {
+      "slug": "caterpillar",
+      "page": "how-to-draw-a-caterpillar.html",
+      "title": "How to Draw a Caterpillar",
+      "subject": "Caterpillar",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "caterpillar",
+        "bug",
+        "leaf"
+      ]
+    },
+    {
+      "slug": "starfish",
+      "page": "how-to-draw-a-starfish.html",
+      "title": "How to Draw a Starfish",
+      "subject": "Starfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "starfish",
+        "sea star",
+        "ocean"
+      ]
+    },
+    {
+      "slug": "astronaut",
+      "page": "how-to-draw-an-astronaut.html",
+      "title": "How to Draw an Astronaut",
+      "subject": "Astronaut",
+      "category": "fantasy",
+      "difficulty": "Easy",
+      "steps": 9,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "astronaut",
+        "space",
+        "moon"
+      ]
+    },
+    {
+      "slug": "baby-dino-egg",
+      "page": "how-to-draw-a-baby-dinosaur-in-an-egg.html",
+      "title": "How to Draw a Baby Dinosaur in an Egg",
+      "subject": "Baby Dinosaur in an Egg",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "dinosaur",
+        "dino",
+        "egg",
+        "baby",
+        "hatching"
+      ]
     }
   ]
 }
