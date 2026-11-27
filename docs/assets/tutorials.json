@@ -1999,6 +1999,59 @@
       "sheet": "assets/cat-facing-left/sheet.png",
       "thumb": "assets/cat-facing-left/final.png",
       "stepsData": "assets/cat-facing-left/steps.js"
+    },
+    {
+      "slug": "ankylosaurus",
+      "title": "How to Draw an Ankylosaurus",
+      "subject": "Ankylosaurus",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "dinosaur",
+        "dino",
+        "ankylosaurus",
+        "armor"
+      ],
+      "page": "tutorials/how-to-draw-an-ankylosaurus.html",
+      "sheet": "assets/ankylosaurus/sheet.png",
+      "thumb": "assets/ankylosaurus/final.png",
+      "stepsData": "assets/ankylosaurus/steps.js"
+    },
+    {
+      "slug": "volcano",
+      "title": "How to Draw a Volcano",
+      "subject": "Volcano",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "volcano",
+        "lava",
+        "eruption"
+      ],
+      "page": "tutorials/how-to-draw-a-volcano.html",
+      "sheet": "assets/volcano/sheet.png",
+      "thumb": "assets/volcano/final.png",
+      "stepsData": "assets/volcano/steps.js"
+    },
+    {
+      "slug": "dino-footprint",
+      "title": "How to Draw a Dinosaur Footprint",
+      "subject": "Dinosaur Footprint",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 4,
+      "tags": [
+        "dinosaur",
+        "dino",
+        "footprint",
+        "track"
+      ],
+      "page": "tutorials/how-to-draw-a-dinosaur-footprint.html",
+      "sheet": "assets/dino-footprint/sheet.png",
+      "thumb": "assets/dino-footprint/final.png",
+      "stepsData": "assets/dino-footprint/steps.js"
     }
   ]
 }

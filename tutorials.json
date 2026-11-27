@@ -1817,6 +1817,53 @@
         "profile",
         "kitten"
       ]
+    },
+    {
+      "slug": "ankylosaurus",
+      "page": "how-to-draw-an-ankylosaurus.html",
+      "title": "How to Draw an Ankylosaurus",
+      "subject": "Ankylosaurus",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "dinosaur",
+        "dino",
+        "ankylosaurus",
+        "armor"
+      ]
+    },
+    {
+      "slug": "volcano",
+      "page": "how-to-draw-a-volcano.html",
+      "title": "How to Draw a Volcano",
+      "subject": "Volcano",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "volcano",
+        "lava",
+        "eruption"
+      ]
+    },
+    {
+      "slug": "dino-footprint",
+      "page": "how-to-draw-a-dinosaur-footprint.html",
+      "title": "How to Draw a Dinosaur Footprint",
+      "subject": "Dinosaur Footprint",
+      "category": "dinosaurs",
+      "difficulty": "Easy",
+      "steps": 4,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "dinosaur",
+        "dino",
+        "footprint",
+        "track"
+      ]
     }
   ]
 }
