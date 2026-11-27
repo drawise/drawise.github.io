@@ -1894,6 +1894,111 @@
       "sheet": "assets/baby-dino-egg/sheet.png",
       "thumb": "assets/baby-dino-egg/final.png",
       "stepsData": "assets/baby-dino-egg/steps.js"
+    },
+    {
+      "slug": "sleeping-cat",
+      "title": "How to Draw a Sleeping Cat",
+      "subject": "Sleeping Cat",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "cat",
+        "sleeping",
+        "kitten",
+        "nap"
+      ],
+      "page": "tutorials/how-to-draw-a-sleeping-cat.html",
+      "sheet": "assets/sleeping-cat/sheet.png",
+      "thumb": "assets/sleeping-cat/final.png",
+      "stepsData": "assets/sleeping-cat/steps.js"
+    },
+    {
+      "slug": "puppy-with-ball",
+      "title": "How to Draw a Puppy with a Ball",
+      "subject": "Puppy with a Ball",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "puppy",
+        "dog",
+        "ball",
+        "play"
+      ],
+      "page": "tutorials/how-to-draw-a-puppy-with-a-ball.html",
+      "sheet": "assets/puppy-with-ball/sheet.png",
+      "thumb": "assets/puppy-with-ball/final.png",
+      "stepsData": "assets/puppy-with-ball/steps.js"
+    },
+    {
+      "slug": "bunny-with-carrot",
+      "title": "How to Draw a Bunny with a Carrot",
+      "subject": "Bunny with a Carrot",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "bunny",
+        "rabbit",
+        "carrot"
+      ],
+      "page": "tutorials/how-to-draw-a-bunny-with-a-carrot.html",
+      "sheet": "assets/bunny-with-carrot/sheet.png",
+      "thumb": "assets/bunny-with-carrot/final.png",
+      "stepsData": "assets/bunny-with-carrot/steps.js"
+    },
+    {
+      "slug": "owl-on-a-branch",
+      "title": "How to Draw an Owl on a Branch",
+      "subject": "Owl on a Branch",
+      "category": "birds",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "owl",
+        "branch",
+        "night",
+        "moon"
+      ],
+      "page": "tutorials/how-to-draw-an-owl-on-a-branch.html",
+      "sheet": "assets/owl-on-a-branch/sheet.png",
+      "thumb": "assets/owl-on-a-branch/final.png",
+      "stepsData": "assets/owl-on-a-branch/steps.js"
+    },
+    {
+      "slug": "panda-with-bamboo",
+      "title": "How to Draw a Panda with Bamboo",
+      "subject": "Panda with Bamboo",
+      "category": "jungle",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "panda",
+        "bamboo"
+      ],
+      "page": "tutorials/how-to-draw-a-panda-with-bamboo.html",
+      "sheet": "assets/panda-with-bamboo/sheet.png",
+      "thumb": "assets/panda-with-bamboo/final.png",
+      "stepsData": "assets/panda-with-bamboo/steps.js"
+    },
+    {
+      "slug": "cat-facing-left",
+      "title": "How to Draw a Cat Facing Left",
+      "subject": "Cat Facing Left",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "cat",
+        "side view",
+        "profile",
+        "kitten"
+      ],
+      "page": "tutorials/how-to-draw-a-cat-facing-left.html",
+      "sheet": "assets/cat-facing-left/sheet.png",
+      "thumb": "assets/cat-facing-left/final.png",
+      "stepsData": "assets/cat-facing-left/steps.js"
     }
   ]
 }

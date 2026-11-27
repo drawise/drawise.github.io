@@ -1724,6 +1724,99 @@
         "baby",
         "hatching"
       ]
+    },
+    {
+      "slug": "sleeping-cat",
+      "page": "how-to-draw-a-sleeping-cat.html",
+      "title": "How to Draw a Sleeping Cat",
+      "subject": "Sleeping Cat",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "cat",
+        "sleeping",
+        "kitten",
+        "nap"
+      ]
+    },
+    {
+      "slug": "puppy-with-ball",
+      "page": "how-to-draw-a-puppy-with-a-ball.html",
+      "title": "How to Draw a Puppy with a Ball",
+      "subject": "Puppy with a Ball",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "puppy",
+        "dog",
+        "ball",
+        "play"
+      ]
+    },
+    {
+      "slug": "bunny-with-carrot",
+      "page": "how-to-draw-a-bunny-with-a-carrot.html",
+      "title": "How to Draw a Bunny with a Carrot",
+      "subject": "Bunny with a Carrot",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "bunny",
+        "rabbit",
+        "carrot"
+      ]
+    },
+    {
+      "slug": "owl-on-a-branch",
+      "page": "how-to-draw-an-owl-on-a-branch.html",
+      "title": "How to Draw an Owl on a Branch",
+      "subject": "Owl on a Branch",
+      "category": "birds",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "owl",
+        "branch",
+        "night",
+        "moon"
+      ]
+    },
+    {
+      "slug": "panda-with-bamboo",
+      "page": "how-to-draw-a-panda-with-bamboo.html",
+      "title": "How to Draw a Panda with Bamboo",
+      "subject": "Panda with Bamboo",
+      "category": "jungle",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "panda",
+        "bamboo"
+      ]
+    },
+    {
+      "slug": "cat-facing-left",
+      "page": "how-to-draw-a-cat-facing-left.html",
+      "title": "How to Draw a Cat Facing Left",
+      "subject": "Cat Facing Left",
+      "category": "pets",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-11-27",
+      "tags": [
+        "cat",
+        "side view",
+        "profile",
+        "kitten"
+      ]
     }
   ]
 }
