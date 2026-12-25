@@ -2349,6 +2349,116 @@
       "sheet": "assets/ballerina/sheet.png",
       "thumb": "assets/ballerina/final.png",
       "stepsData": "assets/ballerina/steps.js"
+    },
+    {
+      "slug": "narwhal",
+      "title": "How to Draw a Narwhal",
+      "subject": "Narwhal",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "narwhal",
+        "whale",
+        "horn",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-a-narwhal.html",
+      "sheet": "assets/narwhal/sheet.png",
+      "thumb": "assets/narwhal/final.png",
+      "stepsData": "assets/narwhal/steps.js"
+    },
+    {
+      "slug": "seal",
+      "title": "How to Draw a Seal",
+      "subject": "Seal",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "seal",
+        "baby seal",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-a-seal.html",
+      "sheet": "assets/seal/sheet.png",
+      "thumb": "assets/seal/final.png",
+      "stepsData": "assets/seal/steps.js"
+    },
+    {
+      "slug": "clownfish",
+      "title": "How to Draw a Clownfish",
+      "subject": "Clownfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "clownfish",
+        "fish",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-a-clownfish.html",
+      "sheet": "assets/clownfish/sheet.png",
+      "thumb": "assets/clownfish/final.png",
+      "stepsData": "assets/clownfish/steps.js"
+    },
+    {
+      "slug": "stingray",
+      "title": "How to Draw a Stingray",
+      "subject": "Stingray",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "stingray",
+        "ray",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-a-stingray.html",
+      "sheet": "assets/stingray/sheet.png",
+      "thumb": "assets/stingray/final.png",
+      "stepsData": "assets/stingray/steps.js"
+    },
+    {
+      "slug": "anglerfish",
+      "title": "How to Draw an Anglerfish",
+      "subject": "Anglerfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "anglerfish",
+        "fish",
+        "deep sea",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-an-anglerfish.html",
+      "sheet": "assets/anglerfish/sheet.png",
+      "thumb": "assets/anglerfish/final.png",
+      "stepsData": "assets/anglerfish/steps.js"
+    },
+    {
+      "slug": "walrus",
+      "title": "How to Draw a Walrus",
+      "subject": "Walrus",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "tags": [
+        "walrus",
+        "tusks",
+        "ocean",
+        "sea animal"
+      ],
+      "page": "tutorials/how-to-draw-a-walrus.html",
+      "sheet": "assets/walrus/sheet.png",
+      "thumb": "assets/walrus/final.png",
+      "stepsData": "assets/walrus/steps.js"
     }
   ]
 }

@@ -2135,6 +2135,104 @@
         "people",
         "character"
       ]
+    },
+    {
+      "slug": "narwhal",
+      "page": "how-to-draw-a-narwhal.html",
+      "title": "How to Draw a Narwhal",
+      "subject": "Narwhal",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "narwhal",
+        "whale",
+        "horn",
+        "ocean",
+        "sea animal"
+      ]
+    },
+    {
+      "slug": "seal",
+      "page": "how-to-draw-a-seal.html",
+      "title": "How to Draw a Seal",
+      "subject": "Seal",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "seal",
+        "baby seal",
+        "ocean",
+        "sea animal"
+      ]
+    },
+    {
+      "slug": "clownfish",
+      "page": "how-to-draw-a-clownfish.html",
+      "title": "How to Draw a Clownfish",
+      "subject": "Clownfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "clownfish",
+        "fish",
+        "ocean",
+        "sea animal"
+      ]
+    },
+    {
+      "slug": "stingray",
+      "page": "how-to-draw-a-stingray.html",
+      "title": "How to Draw a Stingray",
+      "subject": "Stingray",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "stingray",
+        "ray",
+        "ocean",
+        "sea animal"
+      ]
+    },
+    {
+      "slug": "anglerfish",
+      "page": "how-to-draw-an-anglerfish.html",
+      "title": "How to Draw an Anglerfish",
+      "subject": "Anglerfish",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "anglerfish",
+        "fish",
+        "deep sea",
+        "ocean",
+        "sea animal"
+      ]
+    },
+    {
+      "slug": "walrus",
+      "page": "how-to-draw-a-walrus.html",
+      "title": "How to Draw a Walrus",
+      "subject": "Walrus",
+      "category": "ocean",
+      "difficulty": "Easy",
+      "steps": 7,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "walrus",
+        "tusks",
+        "ocean",
+        "sea animal"
+      ]
     }
   ]
 }
