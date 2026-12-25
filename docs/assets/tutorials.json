@@ -2070,6 +2070,168 @@
       "sheet": "assets/velociraptor/sheet.png",
       "thumb": "assets/velociraptor/final.png",
       "stepsData": "assets/velociraptor/steps.js"
+    },
+    {
+      "slug": "sun",
+      "title": "How to Draw a Sun",
+      "subject": "Sun",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "sun",
+        "sky",
+        "weather",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-sun.html",
+      "sheet": "assets/sun/sheet.png",
+      "thumb": "assets/sun/final.png",
+      "stepsData": "assets/sun/steps.js"
+    },
+    {
+      "slug": "crescent-moon",
+      "title": "How to Draw a Crescent Moon",
+      "subject": "Crescent Moon",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 4,
+      "tags": [
+        "moon",
+        "night",
+        "sky",
+        "stars",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-crescent-moon.html",
+      "sheet": "assets/crescent-moon/sheet.png",
+      "thumb": "assets/crescent-moon/final.png",
+      "stepsData": "assets/crescent-moon/steps.js"
+    },
+    {
+      "slug": "house",
+      "title": "How to Draw a House",
+      "subject": "House",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "house",
+        "home",
+        "building",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-house.html",
+      "sheet": "assets/house/sheet.png",
+      "thumb": "assets/house/final.png",
+      "stepsData": "assets/house/steps.js"
+    },
+    {
+      "slug": "tree",
+      "title": "How to Draw a Tree",
+      "subject": "Tree",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "tree",
+        "apple tree",
+        "nature",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-tree.html",
+      "sheet": "assets/tree/sheet.png",
+      "thumb": "assets/tree/final.png",
+      "stepsData": "assets/tree/steps.js"
+    },
+    {
+      "slug": "flower",
+      "title": "How to Draw a Flower",
+      "subject": "Flower",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "flower",
+        "garden",
+        "nature",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-flower.html",
+      "sheet": "assets/flower/sheet.png",
+      "thumb": "assets/flower/final.png",
+      "stepsData": "assets/flower/steps.js"
+    },
+    {
+      "slug": "apple",
+      "title": "How to Draw an Apple",
+      "subject": "Apple",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 4,
+      "tags": [
+        "apple",
+        "fruit",
+        "food",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-an-apple.html",
+      "sheet": "assets/apple/sheet.png",
+      "thumb": "assets/apple/final.png",
+      "stepsData": "assets/apple/steps.js"
+    },
+    {
+      "slug": "balloon",
+      "title": "How to Draw a Balloon",
+      "subject": "Balloon",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 5,
+      "tags": [
+        "balloon",
+        "party",
+        "birthday",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-balloon.html",
+      "sheet": "assets/balloon/sheet.png",
+      "thumb": "assets/balloon/final.png",
+      "stepsData": "assets/balloon/steps.js"
+    },
+    {
+      "slug": "star",
+      "title": "How to Draw a Star",
+      "subject": "Star",
+      "category": "fantasy",
+      "difficulty": "Easy",
+      "steps": 4,
+      "tags": [
+        "star",
+        "night",
+        "sky",
+        "sparkle",
+        "first drawing",
+        "toddler",
+        "easy"
+      ],
+      "page": "tutorials/how-to-draw-a-star.html",
+      "sheet": "assets/star/sheet.png",
+      "thumb": "assets/star/final.png",
+      "stepsData": "assets/star/steps.js"
     }
   ]
 }

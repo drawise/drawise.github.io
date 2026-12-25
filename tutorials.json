@@ -1880,6 +1880,152 @@
         "velociraptor",
         "raptor"
       ]
+    },
+    {
+      "slug": "sun",
+      "page": "how-to-draw-a-sun.html",
+      "title": "How to Draw a Sun",
+      "subject": "Sun",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "sun",
+        "sky",
+        "weather",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "crescent-moon",
+      "page": "how-to-draw-a-crescent-moon.html",
+      "title": "How to Draw a Crescent Moon",
+      "subject": "Crescent Moon",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 4,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "moon",
+        "night",
+        "sky",
+        "stars",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "house",
+      "page": "how-to-draw-a-house.html",
+      "title": "How to Draw a House",
+      "subject": "House",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "house",
+        "home",
+        "building",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "tree",
+      "page": "how-to-draw-a-tree.html",
+      "title": "How to Draw a Tree",
+      "subject": "Tree",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "tree",
+        "apple tree",
+        "nature",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "flower",
+      "page": "how-to-draw-a-flower.html",
+      "title": "How to Draw a Flower",
+      "subject": "Flower",
+      "category": "nature",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "flower",
+        "garden",
+        "nature",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "apple",
+      "page": "how-to-draw-an-apple.html",
+      "title": "How to Draw an Apple",
+      "subject": "Apple",
+      "category": "food",
+      "difficulty": "Easy",
+      "steps": 4,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "apple",
+        "fruit",
+        "food",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "balloon",
+      "page": "how-to-draw-a-balloon.html",
+      "title": "How to Draw a Balloon",
+      "subject": "Balloon",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 5,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "balloon",
+        "party",
+        "birthday",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
+    },
+    {
+      "slug": "star",
+      "page": "how-to-draw-a-star.html",
+      "title": "How to Draw a Star",
+      "subject": "Star",
+      "category": "fantasy",
+      "difficulty": "Easy",
+      "steps": 4,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "star",
+        "night",
+        "sky",
+        "sparkle",
+        "first drawing",
+        "toddler",
+        "easy"
+      ]
     }
   ]
 }
