@@ -2232,6 +2232,123 @@
       "sheet": "assets/star/sheet.png",
       "thumb": "assets/star/final.png",
       "stepsData": "assets/star/steps.js"
+    },
+    {
+      "slug": "girl-with-bow",
+      "title": "How to Draw a Girl with a Bow",
+      "subject": "Girl with a Bow",
+      "category": "people",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "girl",
+        "bow",
+        "people",
+        "character",
+        "cute"
+      ],
+      "page": "tutorials/how-to-draw-a-girl-with-a-bow.html",
+      "sheet": "assets/girl-with-bow/sheet.png",
+      "thumb": "assets/girl-with-bow/final.png",
+      "stepsData": "assets/girl-with-bow/steps.js"
+    },
+    {
+      "slug": "boy-with-cap",
+      "title": "How to Draw a Boy with a Cap",
+      "subject": "Boy with a Cap",
+      "category": "people",
+      "difficulty": "Easy",
+      "steps": 8,
+      "tags": [
+        "boy",
+        "cap",
+        "people",
+        "character",
+        "cute"
+      ],
+      "page": "tutorials/how-to-draw-a-boy-with-a-cap.html",
+      "sheet": "assets/boy-with-cap/sheet.png",
+      "thumb": "assets/boy-with-cap/final.png",
+      "stepsData": "assets/boy-with-cap/steps.js"
+    },
+    {
+      "slug": "princess",
+      "title": "How to Draw a Princess",
+      "subject": "Princess",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "tags": [
+        "princess",
+        "crown",
+        "dress",
+        "wand",
+        "people",
+        "character"
+      ],
+      "page": "tutorials/how-to-draw-a-princess.html",
+      "sheet": "assets/princess/sheet.png",
+      "thumb": "assets/princess/final.png",
+      "stepsData": "assets/princess/steps.js"
+    },
+    {
+      "slug": "superhero",
+      "title": "How to Draw a Superhero",
+      "subject": "Superhero",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "tags": [
+        "superhero",
+        "cape",
+        "mask",
+        "hero",
+        "people",
+        "character"
+      ],
+      "page": "tutorials/how-to-draw-a-superhero.html",
+      "sheet": "assets/superhero/sheet.png",
+      "thumb": "assets/superhero/final.png",
+      "stepsData": "assets/superhero/steps.js"
+    },
+    {
+      "slug": "pirate",
+      "title": "How to Draw a Pirate",
+      "subject": "Pirate",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "tags": [
+        "pirate",
+        "hat",
+        "sword",
+        "people",
+        "character"
+      ],
+      "page": "tutorials/how-to-draw-a-pirate.html",
+      "sheet": "assets/pirate/sheet.png",
+      "thumb": "assets/pirate/final.png",
+      "stepsData": "assets/pirate/steps.js"
+    },
+    {
+      "slug": "ballerina",
+      "title": "How to Draw a Ballerina",
+      "subject": "Ballerina",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "tags": [
+        "ballerina",
+        "ballet",
+        "dancer",
+        "tutu",
+        "people",
+        "character"
+      ],
+      "page": "tutorials/how-to-draw-a-ballerina.html",
+      "sheet": "assets/ballerina/sheet.png",
+      "thumb": "assets/ballerina/final.png",
+      "stepsData": "assets/ballerina/steps.js"
     }
   ]
 }

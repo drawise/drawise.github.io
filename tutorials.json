@@ -43,6 +43,10 @@
     {
       "name": "Cute Monsters",
       "slug": "monsters"
+    },
+    {
+      "slug": "people",
+      "name": "People & Characters"
     }
   ],
   "tutorials": [
@@ -2025,6 +2029,111 @@
         "first drawing",
         "toddler",
         "easy"
+      ]
+    },
+    {
+      "slug": "girl-with-bow",
+      "page": "how-to-draw-a-girl-with-a-bow.html",
+      "title": "How to Draw a Girl with a Bow",
+      "subject": "Girl with a Bow",
+      "category": "people",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "girl",
+        "bow",
+        "people",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "slug": "boy-with-cap",
+      "page": "how-to-draw-a-boy-with-a-cap.html",
+      "title": "How to Draw a Boy with a Cap",
+      "subject": "Boy with a Cap",
+      "category": "people",
+      "difficulty": "Easy",
+      "steps": 8,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "boy",
+        "cap",
+        "people",
+        "character",
+        "cute"
+      ]
+    },
+    {
+      "slug": "princess",
+      "page": "how-to-draw-a-princess.html",
+      "title": "How to Draw a Princess",
+      "subject": "Princess",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "princess",
+        "crown",
+        "dress",
+        "wand",
+        "people",
+        "character"
+      ]
+    },
+    {
+      "slug": "superhero",
+      "page": "how-to-draw-a-superhero.html",
+      "title": "How to Draw a Superhero",
+      "subject": "Superhero",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "superhero",
+        "cape",
+        "mask",
+        "hero",
+        "people",
+        "character"
+      ]
+    },
+    {
+      "slug": "pirate",
+      "page": "how-to-draw-a-pirate.html",
+      "title": "How to Draw a Pirate",
+      "subject": "Pirate",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "pirate",
+        "hat",
+        "sword",
+        "people",
+        "character"
+      ]
+    },
+    {
+      "slug": "ballerina",
+      "page": "how-to-draw-a-ballerina.html",
+      "title": "How to Draw a Ballerina",
+      "subject": "Ballerina",
+      "category": "people",
+      "difficulty": "Medium",
+      "steps": 9,
+      "dateAdded": "2026-12-25",
+      "tags": [
+        "ballerina",
+        "ballet",
+        "dancer",
+        "tutu",
+        "people",
+        "character"
       ]
     }
   ]
