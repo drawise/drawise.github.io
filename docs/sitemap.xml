@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://drawise.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-an-airplane.html</loc>
@@ -201,6 +201,10 @@
     <lastmod>2026-11-19</lastmod>
   </url>
   <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-fireworks.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-fish.html</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
@@ -305,6 +309,10 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-a-midnight-clock.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-mitten.html</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
@@ -343,6 +351,14 @@
   <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-parrot.html</loc>
     <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-a-party-hat.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-a-party-popper.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-pebble-buddy.html</loc>
@@ -453,12 +469,20 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-a-snow-globe.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-snowflake.html</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-snowman.html</loc>
     <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://drawise.github.io/tutorials/how-to-draw-a-sparkler.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://drawise.github.io/tutorials/how-to-draw-a-sprout-buddy.html</loc>

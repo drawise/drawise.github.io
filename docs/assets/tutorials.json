@@ -2459,6 +2459,123 @@
       "sheet": "assets/walrus/sheet.png",
       "thumb": "assets/walrus/final.png",
       "stepsData": "assets/walrus/steps.js"
+    },
+    {
+      "slug": "fireworks",
+      "title": "How to Draw Fireworks",
+      "subject": "Fireworks",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "fireworks",
+        "new year",
+        "celebration",
+        "holiday",
+        "night sky",
+        "party"
+      ],
+      "page": "tutorials/how-to-draw-fireworks.html",
+      "sheet": "assets/fireworks/sheet.png",
+      "thumb": "assets/fireworks/final.png",
+      "stepsData": "assets/fireworks/steps.js"
+    },
+    {
+      "slug": "party-popper",
+      "title": "How to Draw a Party Popper",
+      "subject": "Party Popper",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "party popper",
+        "confetti",
+        "new year",
+        "celebration",
+        "birthday",
+        "party"
+      ],
+      "page": "tutorials/how-to-draw-a-party-popper.html",
+      "sheet": "assets/party-popper/sheet.png",
+      "thumb": "assets/party-popper/final.png",
+      "stepsData": "assets/party-popper/steps.js"
+    },
+    {
+      "slug": "party-hat",
+      "title": "How to Draw a Party Hat",
+      "subject": "Party Hat",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "party hat",
+        "new year",
+        "birthday",
+        "celebration",
+        "party"
+      ],
+      "page": "tutorials/how-to-draw-a-party-hat.html",
+      "sheet": "assets/party-hat/sheet.png",
+      "thumb": "assets/party-hat/final.png",
+      "stepsData": "assets/party-hat/steps.js"
+    },
+    {
+      "slug": "midnight-clock",
+      "title": "How to Draw a Midnight Clock",
+      "subject": "Midnight Clock",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "clock",
+        "midnight",
+        "new year",
+        "countdown",
+        "time"
+      ],
+      "page": "tutorials/how-to-draw-a-midnight-clock.html",
+      "sheet": "assets/midnight-clock/sheet.png",
+      "thumb": "assets/midnight-clock/final.png",
+      "stepsData": "assets/midnight-clock/steps.js"
+    },
+    {
+      "slug": "sparkler",
+      "title": "How to Draw a Sparkler",
+      "subject": "Sparkler",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "sparkler",
+        "new year",
+        "celebration",
+        "fireworks",
+        "party"
+      ],
+      "page": "tutorials/how-to-draw-a-sparkler.html",
+      "sheet": "assets/sparkler/sheet.png",
+      "thumb": "assets/sparkler/final.png",
+      "stepsData": "assets/sparkler/steps.js"
+    },
+    {
+      "slug": "snow-globe",
+      "title": "How to Draw a Snow Globe",
+      "subject": "Snow Globe",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "tags": [
+        "snow globe",
+        "winter",
+        "christmas",
+        "new year",
+        "snowman",
+        "holiday"
+      ],
+      "page": "tutorials/how-to-draw-a-snow-globe.html",
+      "sheet": "assets/snow-globe/sheet.png",
+      "thumb": "assets/snow-globe/final.png",
+      "stepsData": "assets/snow-globe/steps.js"
     }
   ]
 }

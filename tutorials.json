@@ -2233,6 +2233,111 @@
         "ocean",
         "sea animal"
       ]
+    },
+    {
+      "slug": "fireworks",
+      "page": "how-to-draw-fireworks.html",
+      "title": "How to Draw Fireworks",
+      "subject": "Fireworks",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "fireworks",
+        "new year",
+        "celebration",
+        "holiday",
+        "night sky",
+        "party"
+      ]
+    },
+    {
+      "slug": "party-popper",
+      "page": "how-to-draw-a-party-popper.html",
+      "title": "How to Draw a Party Popper",
+      "subject": "Party Popper",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "party popper",
+        "confetti",
+        "new year",
+        "celebration",
+        "birthday",
+        "party"
+      ]
+    },
+    {
+      "slug": "party-hat",
+      "page": "how-to-draw-a-party-hat.html",
+      "title": "How to Draw a Party Hat",
+      "subject": "Party Hat",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "party hat",
+        "new year",
+        "birthday",
+        "celebration",
+        "party"
+      ]
+    },
+    {
+      "slug": "midnight-clock",
+      "page": "how-to-draw-a-midnight-clock.html",
+      "title": "How to Draw a Midnight Clock",
+      "subject": "Midnight Clock",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "clock",
+        "midnight",
+        "new year",
+        "countdown",
+        "time"
+      ]
+    },
+    {
+      "slug": "sparkler",
+      "page": "how-to-draw-a-sparkler.html",
+      "title": "How to Draw a Sparkler",
+      "subject": "Sparkler",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "sparkler",
+        "new year",
+        "celebration",
+        "fireworks",
+        "party"
+      ]
+    },
+    {
+      "slug": "snow-globe",
+      "page": "how-to-draw-a-snow-globe.html",
+      "title": "How to Draw a Snow Globe",
+      "subject": "Snow Globe",
+      "category": "things",
+      "difficulty": "Easy",
+      "steps": 6,
+      "dateAdded": "2026-12-26",
+      "tags": [
+        "snow globe",
+        "winter",
+        "christmas",
+        "new year",
+        "snowman",
+        "holiday"
+      ]
     }
   ]
 }

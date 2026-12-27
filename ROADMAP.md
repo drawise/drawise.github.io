@@ -11,7 +11,7 @@ Age bands:
 
 Status: ✅ live · 🔜 in the first batch · blank = planned.
 
-**Full roadmap complete — all 70 tutorials live as of Nov 17, 2026. Library extended to 80 on Nov 18, 2026 (Christmas batch + Dinosaurs category) and to 96 on Nov 19, 2026 (vehicles + wild animals + Cute Monsters), then to **100** on Nov 22, 2026 (Winter 4: snowflake, hot chocolate, mitten, sled), to **118** on Nov 27, 2026 (Everyday Favorites 8 + Variants 6 + Dinosaurs round 2: ankylosaurus, velociraptor, volcano, dino-footprint), and to **138** on Dec 25, 2026 (First Drawings 8 + new People & Characters category 6 + Ocean round 2: narwhal, seal, clownfish, stingray, anglerfish, walrus).**
+**Full roadmap complete — all 70 tutorials live as of Nov 17, 2026. Library extended to 80 on Nov 18, 2026 (Christmas batch + Dinosaurs category) and to 96 on Nov 19, 2026 (vehicles + wild animals + Cute Monsters), then to **100** on Nov 22, 2026 (Winter 4: snowflake, hot chocolate, mitten, sled), to **118** on Nov 27, 2026 (Everyday Favorites 8 + Variants 6 + Dinosaurs round 2: ankylosaurus, velociraptor, volcano, dino-footprint), and to **138** on Dec 25, 2026 (First Drawings 8 + new People & Characters category 6 + Ocean round 2: narwhal, seal, clownfish, stingray, anglerfish, walrus), and to **144** on Dec 26, 2026 (New Year's 6: fireworks, party popper, party hat, midnight clock, sparkler, snow globe).**
 
 ## First batch (produce in this order)
 
