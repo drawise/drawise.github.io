@@ -5,7 +5,8 @@ Reads tutorials.json (repo root) and regenerates everything that depends on
 the tutorial list, so adding a tutorial never means hand-editing listings:
 
   * homepage gallery cards      (docs/index.html, between GALLERY markers;
-                                 newest 6 by dateAdded first, then manifest order)
+                                 newest batch (latest dateAdded) first,
+                                 then manifest order)
   * homepage filter chips       (docs/index.html, between CHIPS markers)
   * related-tutorials cards     (each docs/tutorials/*.html, RELATED markers)
   * docs/sitemap.xml
@@ -108,12 +109,14 @@ def main():
         fail(errors)
 
     # ---- homepage: gallery + chips --------------------------------------
-    # Gallery order: newest 6 (by dateAdded, manifest order breaks ties)
-    # first so fresh batches lead the page, then the rest in manifest order.
+    # Gallery order: the newest batch (every tutorial sharing the latest
+    # dateAdded, in manifest order) first so fresh batches lead the page
+    # whatever their size, then the rest in manifest order.
     indexed = list(enumerate(tuts))
-    newest = sorted(indexed, key=lambda p: (p[1]["dateAdded"], p[0]))[-6:]
+    latest = max(t["dateAdded"] for t in tuts)
+    newest = [(i, t) for i, t in indexed if t["dateAdded"] == latest]
     newest_idx = {i for i, _ in newest}
-    ordered = [t for _, t in sorted(newest)] + [t for i, t in indexed if i not in newest_idx]
+    ordered = [t for _, t in newest] + [t for i, t in indexed if i not in newest_idx]
     index_path = os.path.join(DOCS, "index.html")
     index = open(index_path).read()
     cards = "\n".join(card(t, cats[t["category"]], "") for t in ordered)
